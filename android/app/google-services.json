@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "958424053894",
+    "project_id": "mednotes-283fd",
+    "storage_bucket": "mednotes-283fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:958424053894:android:11de698348da859c197907",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJ020wsFu9cnuFPNhe_Nhla_POu4CGkus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
